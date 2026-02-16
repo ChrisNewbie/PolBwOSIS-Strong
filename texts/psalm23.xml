@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.bibletechnologies.net/2003/OSIS/namespace ../schema/osisCore.2.1.1.xsd">
+
+    <osisText osisIDWork="BW" xml:lang="pl" osisRefWork="Bible">
+        <header>
+            <work osisWork="BW">
+                <title>Biblia Warszawska</title>
+                <identifier type="OSIS">Bible.pl.BW</identifier>
+                <refSystem>Bible.MT</refSystem>
+            </work>
+        </header>
+
+        <div type="book" osisID="Ps">
+            <title>Księga Psalmów</title>
+            <chapter osisID="Ps.23">
+                <title>Psalm 23</title>
+                <lg>
+                    <l>
+                        <verse osisID="Ps.23.1">
+                            <w lemma="strong:H3068">Pan</w>
+                            jest <w lemma="strong:H7462">pasterzem</w> moim,
+                            <w lemma="strong:H3808">niczego</w> mi nie <w lemma="strong:H2637">braknie</w>.
+                        </verse>
+                    </l>
+                    <l>
+                        <verse osisID="Ps.23.2">
+                            Na niwach zielonych pasie mnie, nad wody spokojne prowadzi mnie.
+                        </verse>
+                    </l>
+                </lg>
+            </chapter>
+        </div>
+    </osisText>
+</osis>
